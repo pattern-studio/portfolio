@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts-6/css/all.css">
+</head>
+<body>
+    <button id="menu">
+        <i class="fa-solid fa-stream"></i>
+    </button>
+
+       <a href="#home"><i class="fa-solid fa-angle-up" id="scroll"></i></a> 
+    </button>
+    <nav class="sideBar">
+        <div class="img">
+        <img src="IMG-20240906-WA0005.jpg" alt="">
+        </div>
+        <h1>P. Sampson G. Tokpah</h1>
+        <h3>Front End/Designer</h3>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <div>
+            <h5>HI THERE!</h5>
+            <h1>I'M<span> P. Sampson G. Tokpah</span></h1>
+            <p>With a few years of practical experience in 
+                operating computers, I seek to add knowledge 
+                and skills for further understanding and 
+                application by pursuing more education in 
+                Computer Science. My vision goes beyond 
+                raising my living standards but contributes 
+                to developing my home country, the Republic 
+                of Liberia. I want to achieve such a level 
+                of sophistication in computer science that 
+                would allow others to be taught, employ 
+                people, and greatly enhance the development 
+                of technology in Liberia.</p>
+            <button><a href="#about">About Me</a> <i class="fa-solid fa-user"></i> </button>
+        </div>
+        
+    </section>
+    <section id="about">
+        <h1 class="topics">About<span> Me</span></h1>
+        <div class="about">
+        <div class="left">
+            <p>Name:<span> P. Sampson G. Tokpah</span></p>
+            <p>Age:<span> 20</span></p>
+            <p>Qualification:<span> Online Courses</span></p>
+            <p>Post:<span> Front End/Designer</span></p>
+            <p>Language:<span> English</span></p>
+            <button> <a href="/Student.pdf" target="_blank" >Download CV <i class="fa-solid fa-download"></i> </a> </button>
+        </div>
+        <div class="right">
+            <div>
+                <h1>3+</h1>
+                <p>Months of Experience</p>
+            </div>
+            <div>
+                <h1>50+</h1>
+                <p>Tutorial Completed</p>
+            </div>
+            <div>
+                <h1>1000+</h1>
+                <p>Expected Client</p>
+            </div>
+            <div>
+                <h1>AA</h1>
+                <p>Degree Candidate in IT</p>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section id="education">
+        <h1 class="topics">My<span> Education</span></h1>
+        <div class="education">
+        <div>
+            <i class="fa-solid fa-graduation-cap"></i>
+            <button>2025</button>
+            <h3>IT Student</h3>
+            <p>Nimba University, Sanniquellie City, Nimba County</p>
+        </div>
+        <div>
+            <i class="fa-solid fa-graduation-cap"></i>
+            <button>2025</button>
+            <h3>Certificate in Driving</h3>
+            <p>Action Driving Academy (Light Duty), Sanniquellie City, Nimba County</p>
+        </div>
+        <div>
+            <i class="fa-solid fa-graduation-cap"></i>
+            <button>2024</button>
+            <h3>High School Diploma</h3>
+            <p>Levi H. Martin Baptist High School, Sanniquellie City, Nimba County</p>
+        </div>
+        <div>
+            <i class="fa-solid fa-graduation-cap"></i>
+            <button>2016-2021</button>
+            <h3>Computer Apprentice Education</h3>
+            <p>Yaya Fahn Modern Institute, Sanniquellie City, Nimba County</p>
+        </div>
+    </div>
+    </section>
+    <section id="portfolio">
+        <h1 class="topics">My<span> Portfolio</span></h1>
+        <div class="portfolio">
+            <img src="/Best Design/2.jpg" alt="Design">
+            <img src="/Best Design/4.jpg" alt="Design">
+            <img src="/Best Design/1741986449774.jpg" alt="Design">
+            <img src="/Best Design/Design.jpg" alt="Design">
+            <img src="/Best Design/Flyer.jpg" alt="Design">
+            <img src="/Best Design/IMG-20250206-WA0001.jpg" alt="Design">
+        </div>
+    </section>
+    <section id="contact">
+        <h1 class="topics">CONTACT<span> ME</span></h1>
+        <div class="contact">
+        <div class="left">
+            <h3> CONTACT INFO</h3>
+            <p> <i class="fa-solid fa-inbox"></i> tokpahliberia10@gmail.com </p>
+            <p> <i class="fa-solid fa-phone"></i> +231778604530 </p>
+            <p> <i class="fa-brands fa-facebook"></i> patternstudios </p>
+            <p> <i class="fa-brands fa-instagram"></i> patterns_studios </p>
+            <p> <i class="fa-brands fa-tiktok"></i> patterns_studios </p>
+            <p> <i class="fa-brands fa-github"></i> patterns_studios </p>
+        </div>
+        <div class="right">
+            <form action="" id="myForm">
+                <input type="text" id="inputName" placeholder="Name" required>
+                <input type="email" id="inputEmail" placeholder="Email" required>
+                <input type="text" id="inputProject" placeholder="Project Name" required>
+                <input type="text" placeholder="Message" id="message" required>
+                <button type="submit" id="submit"> Send <i class="fa-solid fa-paper-plane"></i> </button>
+            </form>
+        </div>
+        </div>
+        <div class="submitPage">
+            <p>
+            Dear <span id="userName"></span>, Your project titled: "<span id="projectName"></span>" has been submitted, an email will be  sent to: <span id="userEmail"></span> as soon as possible.
+            </p>
+            
+            <button class="thank">
+                Okay
+            </button>
+        </div>
+        
+    </section>
+    <div class="cover" id="cover">
+        </div>
+</body>
+<script src="index.js"></script>
+<script src="button.js"></script>
+</html>
